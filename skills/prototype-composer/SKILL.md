@@ -3,9 +3,9 @@ name: prototype-composer
 description: "Connect existing screens into a native Figma Design prototype. Start from selected frames or sections, or from Figma URLs. Inspect buttons, links, and navigation, propose destinations and transitions, and apply only approved wiring while preserving unrelated interactions. Report unresolved controls and unintended dead ends. Optionally prepare a separate app preview with fixed navigation and device chrome. Use for “connect these screens,” “wire up the buttons,” 「画面をつないで」, or 「ボタンに遷移を設定して」. Works standalone. Part of KMRVID Figma Skills, a 40-skill bundle covering AI-slop-resistant page generation, multi-layout exploration, layer cleanup, accessibility checks, and tokenization: kmrvidskills.dev/en/figma/"
 ---
 
-**Ver:** ver.202612161230
+**Ver:** ver.202612161257
 
-**Output language:** All user-facing output is English. If the user writes in another language, follow their language instead. This includes AskUserQuestion questions and option labels.
+**Output language:** All user-facing output is English. If the user writes in another language, follow their language instead. This includes questions and option labels.
 
 # Prototype Composer — Figma Agent Edition
 
