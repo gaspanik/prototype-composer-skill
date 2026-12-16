@@ -43,7 +43,7 @@ skills/
 
 ## Getting started
 
-**Once published on Figma Community**, you'll be able to add this skill directly from the [AI Skills library](https://www.figma.com/community/ai-skills) — no download needed. Until then, register it from source:
+**From Figma Community:** add this skill directly from its [Community page](https://www.figma.com/community/skill/203392) — no download needed. Or register it from source:
 
 ```bash
 git clone https://github.com/gaspanik/prototype-composer-skill
